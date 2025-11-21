@@ -27,11 +27,10 @@ The only way to unlock websites is by earning coins... and the only way to earn 
 
 ### Steps to Install
 
-1. **Download or Clone This Repository**
-   ```bash
-   git clone https://github.com/DaytimeDev/CostlyBrowsing.git
-   cd CostlyBrowsing
-   ```
+1. **Download the Extension**
+   - Go to the [Releases page](https://github.com/DaytimeDev/CostlyBrowsing/releases)
+   - Download the latest release ZIP file (e.g., `V1.0.zip`)
+   - Extract the ZIP file to a folder on your computer
 
 2. **Open Chrome Extensions Page**
    - Open Chrome and navigate to `chrome://extensions/`
@@ -42,7 +41,7 @@ The only way to unlock websites is by earning coins... and the only way to earn 
 
 4. **Load the Extension**
    - Click "Load unpacked"
-   - Navigate to the `CostlyBrowsing` folder and select it
+   - Navigate to the extracted `CostlyBrowsing` folder and select it
    - The extension should now appear in your extensions list
 
 5. **Witness the Carnage**
