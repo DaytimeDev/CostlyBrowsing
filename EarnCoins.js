@@ -3,7 +3,7 @@ const addCoin = document.getElementById('addCoin');
 // Every second spawn in an "addCoin" element and delete it after 1 second
 
 // Get the initial amount of coins
-let initialCoins = 0;
+let initialCoins = 20;
 function getCoins() {
     return new Promise((resolve, reject) => {
         chrome.storage.local.get(['coins'], function (result) {
